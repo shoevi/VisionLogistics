@@ -1,0 +1,265 @@
+{
+	"labels": {
+		"name": "carmor",
+		"aliases": ["customarmor", "varmor"]
+	},
+	"bonus_refresh_ticks": 40,
+	"combat_tick_nearby_radius": 12.0,
+	"advanced_combat": {
+		"enabled": true,
+		"momentum_min_pieces": 3,
+		"momentum_max_stacks": 5,
+		"momentum_stack_gain_on_hit": 1,
+		"momentum_decay_seconds": 8.0,
+		"momentum_outgoing_damage_per_stack": 0.015,
+		"momentum_incoming_reduction_per_stack": 0.01
+	},
+	"messages": {
+		"ready": "Custom armor module ready",
+		"description": "Manage custom armor",
+		"usage": "/carmor help",
+		"divider": "&8&m-----------------------------",
+		"help_title": "&b&lCustom Armor Commands",
+		"help_sets": "&7Set IDs: &f{sets}",
+		"list_title": "&b&lCustom Armor Sets",
+		"list_line": "&7• &f{id}",
+		"list_empty": "No custom armor sets are configured",
+		"admin_only": "You do not have permission to give custom armor",
+		"target_offline": "That player must be online",
+		"unknown_set": "Unknown custom armor set",
+		"unknown_piece": "Unknown custom armor piece",
+		"heroic_upgrade_invalid": "Heroic Upgrade only works on diamond armor pieces",
+		"give_usage": "Usage: /carmor give <player> <set>",
+		"giveall_usage": "Usage: /carmor giveall <player>",
+		"godset_usage": "Usage: /carmor godset <player> [set]",
+		"heroic_usage": "Usage: /carmor heroic <player>",
+		"given_sender": "&aGave &f{set}&a armor to &f{player}&a (&f{pieces}&a pieces).",
+		"given_target": "&bYou received the &f{set} &barmor set from &f{player}&b (&f{pieces}&b pieces).",
+		"given_all_sender": "&aGave all armor sets to &f{player}&a (&f{sets}&a sets, &f{pieces}&a pieces).",
+		"given_all_target": "&bYou received all armor sets from &f{player}&b (&f{sets}&b sets, &f{pieces}&b pieces).",
+		"godset_sender": "&aGave god &f{set}&a armor + sword to &f{player}&a (&f{items}&a items).",
+		"godset_target": "&bYou received a god &f{set} &bset + sword from &f{player}&b (&f{items}&b items).",
+		"heroic_sender": "&aGave the heroic armor set + sword to &f{player}&a (&f{items}&a items).",
+		"heroic_target": "&bYou received the heroic armor set + sword from &f{player}&b (&f{items}&b items)."
+	},
+	"help_lines": [
+		"&7/carmor list",
+		"&7/carmor give <player> <set>",
+		"&7/carmor giveall <player>",
+		"&7/carmor godset <player> [set]",
+		"&7/carmor heroic <player>"
+	],
+	"sets": [
+		{
+			"id": "ancient",
+			"name": "&6&lAncient",
+			"bonus_lore": ["&8&m------------------------", "&6&lSET BONUS", "&7+35% Outgoing Damage", "&7+10% Outgoing Damage from Soul Enchants", "&7-15% Incoming Damage", "&7-50% Knockback", "&7Auto Bless every 10s", "&7Leviathan's Curse: +10% damage for 8s", "&8&m------------------------"],
+			"auto_bless_min_pieces": 4,
+			"auto_bless_interval_seconds": 10,
+			"curse_damage_percent": 0.10,
+			"curse_strength_level": 0,
+			"curse_duration_seconds": 8,
+			"pieces": {
+				"helmet": {
+					"material": "netherite_helmet",
+					"name": "&6&lAncient Helm",
+					"lore": ["&8&m------------------------", "&6&lHEROIC HELMET", "&7Set: &fAncient", "&7Bonus: &fAuto Bless + Leviathan's Curse", "&7Role: &fPressure duelist", "&8&m------------------------"],
+					"glint": true,
+					"piece_bonuses": [{"effect": "strength", "amplifier": 0, "duration_seconds": 6}]
+				},
+				"chestplate": {
+					"material": "netherite_chestplate",
+					"name": "&6&lAncient Chestplate",
+					"lore": ["&8&m------------------------", "&6&lHEROIC CHESTPLATE", "&7Set: &fAncient", "&7Bonus: &f+35% outgoing damage", "&7Role: &fPressure duelist", "&8&m------------------------"],
+					"glint": true,
+					"piece_bonuses": [{"effect": "absorption", "amplifier": 0, "duration_seconds": 6}]
+				},
+				"leggings": {
+					"material": "netherite_leggings",
+					"name": "&6&lAncient Leggings",
+					"lore": ["&8&m------------------------", "&6&lHEROIC LEGGINGS", "&7Set: &fAncient", "&7Bonus: &f-15% incoming damage", "&7Role: &fPressure duelist", "&8&m------------------------"],
+					"glint": true,
+					"piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]
+				},
+				"boots": {
+					"material": "netherite_boots",
+					"name": "&6&lAncient Boots",
+					"lore": ["&8&m------------------------", "&6&lHEROIC BOOTS", "&7Set: &fAncient", "&7Bonus: &f-50% knockback", "&7Role: &fPressure duelist", "&8&m------------------------"],
+					"glint": true,
+					"piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]
+				}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.15, "incoming_damage_percent": 0.05, "knockback_reduction_percent": 0.15, "effect": "strength", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.35, "incoming_damage_percent": 0.15, "knockback_reduction_percent": 0.50, "effect": "strength", "amplifier": 1, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "dimensional_traveler",
+			"name": "&d&lDimensional Traveler",
+			"bonus_lore": ["&8&m------------------------", "&d&lSET BONUS", "&7+30% Outgoing Damage", "&7Dimensional Shift Passive Ability", "&7Time Splitter: +10% Outgoing Damage", "&7Immune to Monopoly Mask", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "diamond_helmet", "name": "&d&lTraveler Helm", "lore": ["&8&m------------------------", "&d&lHEROIC HELMET", "&7Set: &fDimensional Traveler", "&7Bonus: &fDimensional Shift", "&7Role: &fMobility bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "night_vision", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "diamond_chestplate", "name": "&d&lTraveler Chestplate", "lore": ["&8&m------------------------", "&d&lHEROIC CHESTPLATE", "&7Set: &fDimensional Traveler", "&7Bonus: &f+30% outgoing damage", "&7Role: &fMobility bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "diamond_leggings", "name": "&d&lTraveler Leggings", "lore": ["&8&m------------------------", "&d&lHEROIC LEGGINGS", "&7Set: &fDimensional Traveler", "&7Bonus: &fDimensional Shift", "&7Role: &fMobility bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "diamond_boots", "name": "&d&lTraveler Boots", "lore": ["&8&m------------------------", "&d&lHEROIC BOOTS", "&7Set: &fDimensional Traveler", "&7Bonus: &fTime Splitter", "&7Role: &fMobility bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 1, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.10, "incoming_damage_percent": 0.03, "effect": "speed", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.30, "incoming_damage_percent": 0.05, "effect": "speed", "amplifier": 1, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "dragon_slayer",
+			"name": "&c&lDragon Slayer",
+			"bonus_lore": ["&8&m------------------------", "&c&lSET BONUS", "&7+15% Outgoing Damage", "&7-15% Incoming Damage", "&7Immune to Freezes", "&7Mastery: Enchant Reflect X", "&7Negate 75% of Enemy Silence", "&7+25% Mastery Enchant Negation", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "diamond_helmet", "name": "&c&lSlayer Helm", "lore": ["&8&m------------------------", "&c&lHEROIC HELMET", "&7Set: &fDragon Slayer", "&7Bonus: &fMastery Reflect", "&7Role: &fAnti-control bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "fire_resistance", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "diamond_chestplate", "name": "&c&lSlayer Chestplate", "lore": ["&8&m------------------------", "&c&lHEROIC CHESTPLATE", "&7Set: &fDragon Slayer", "&7Bonus: &f+15% outgoing damage", "&7Role: &fAnti-control bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "resistance", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "diamond_leggings", "name": "&c&lSlayer Leggings", "lore": ["&8&m------------------------", "&c&lHEROIC LEGGINGS", "&7Set: &fDragon Slayer", "&7Bonus: &f-15% incoming damage", "&7Role: &fAnti-control bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "strength", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "diamond_boots", "name": "&c&lSlayer Boots", "lore": ["&8&m------------------------", "&c&lHEROIC BOOTS", "&7Set: &fDragon Slayer", "&7Bonus: &fImmune to freezes", "&7Role: &fAnti-control bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.05, "incoming_damage_percent": 0.05, "effect": "resistance", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.15, "incoming_damage_percent": 0.15, "effect": "resistance", "amplifier": 1, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "engineer",
+			"name": "&7&lEngineer",
+			"bonus_lore": ["&8&m------------------------", "&7&lSET BONUS", "&7-35% Incoming Damage", "&7Invisible on /near", "&7Immune to Teleblock", "&7Gears IV", "&7B-2 Bomber Passive Ability", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "iron_helmet", "name": "&7&lEngineer Helm", "lore": ["&8&m------------------------", "&7&lHEROIC HELMET", "&7Set: &fEngineer", "&7Bonus: &fInvisible on /near", "&7Role: &fSiege utility", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "night_vision", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "iron_chestplate", "name": "&7&lEngineer Chestplate", "lore": ["&8&m------------------------", "&7&lHEROIC CHESTPLATE", "&7Set: &fEngineer", "&7Bonus: &f-35% incoming damage", "&7Role: &fSiege utility", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "resistance", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "iron_leggings", "name": "&7&lEngineer Leggings", "lore": ["&8&m------------------------", "&7&lHEROIC LEGGINGS", "&7Set: &fEngineer", "&7Bonus: &fTeleblock immunity", "&7Role: &fSiege utility", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "haste", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "iron_boots", "name": "&7&lEngineer Boots", "lore": ["&8&m------------------------", "&7&lHEROIC BOOTS", "&7Set: &fEngineer", "&7Bonus: &fGears IV", "&7Role: &fSiege utility", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "incoming_damage_percent": 0.10, "effect": "speed", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "incoming_damage_percent": 0.35, "effect": "invisibility", "amplifier": 0, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "koth",
+			"name": "&e&lKOTH",
+			"bonus_lore": ["&8&m------------------------", "&e&lSET BONUS", "&7+20% PvP Damage", "&7+20% PvE Damage", "&7Auto Bless every 10s", "&7No Fall Damage", "&7Sword Bonus: +7.5% Outgoing Damage", "&7Axe Bonus: +50% Outgoing Durability Damage", "&8&m------------------------"],
+			"auto_bless_min_pieces": 4,
+			"auto_bless_interval_seconds": 10,
+			"pieces": {
+				"helmet": {"material": "golden_helmet", "name": "&e&lKOTH Helm", "lore": ["&8&m------------------------", "&e&lHEROIC HELMET", "&7Set: &fKOTH", "&7Bonus: &fAuto Bless", "&7Role: &fCapture bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "golden_chestplate", "name": "&e&lKOTH Chestplate", "lore": ["&8&m------------------------", "&e&lHEROIC CHESTPLATE", "&7Set: &fKOTH", "&7Bonus: &f+20% PvP damage", "&7Role: &fCapture bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "strength", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "golden_leggings", "name": "&e&lKOTH Leggings", "lore": ["&8&m------------------------", "&e&lHEROIC LEGGINGS", "&7Set: &fKOTH", "&7Bonus: &f+20% PvE damage", "&7Role: &fCapture bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "regeneration", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "golden_boots", "name": "&e&lKOTH Boots", "lore": ["&8&m------------------------", "&e&lHEROIC BOOTS", "&7Set: &fKOTH", "&7Bonus: &fNo fall damage", "&7Role: &fCapture bruiser", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.10, "effect": "speed", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.20, "incoming_damage_percent": 0.05, "effect": "resistance", "amplifier": 0, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "mutant",
+			"name": "&a&lMutant",
+			"bonus_lore": ["&8&m------------------------", "&a&lSET BONUS", "&7Up to +10% Outgoing Damage", "&7Up to -8% Incoming Damage", "&7Scorched Ripple OR Lingering TNT Ability", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "chainmail_helmet", "name": "&a&lMutant Helm", "lore": ["&8&m------------------------", "&a&lHEROIC HELMET", "&7Set: &fMutant", "&7Bonus: &fScorched Ripple or Lingering TNT", "&7Role: &fExplosive skirmisher", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "strength", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "chainmail_chestplate", "name": "&a&lMutant Chestplate", "lore": ["&8&m------------------------", "&a&lHEROIC CHESTPLATE", "&7Set: &fMutant", "&7Bonus: &fUp to +10% outgoing damage", "&7Role: &fExplosive skirmisher", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "absorption", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "chainmail_leggings", "name": "&a&lMutant Leggings", "lore": ["&8&m------------------------", "&a&lHEROIC LEGGINGS", "&7Set: &fMutant", "&7Bonus: &fUp to -8% incoming damage", "&7Role: &fExplosive skirmisher", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "chainmail_boots", "name": "&a&lMutant Boots", "lore": ["&8&m------------------------", "&a&lHEROIC BOOTS", "&7Set: &fMutant", "&7Bonus: &fExplosive pressure", "&7Role: &fExplosive skirmisher", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.05, "incoming_damage_percent": -0.04, "effect": "strength", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.10, "incoming_damage_percent": -0.08, "effect": "strength", "amplifier": 1, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "phantom",
+			"name": "&5&lPhantom",
+			"bonus_lore": ["&8&m------------------------", "&5&lSET BONUS", "&7+55% Outgoing Damage", "&7+25% Incoming Damage", "&7Guarantees one Holy White Scroll'd item per kill", "&7Phantom Scythe: +5% Outgoing Damage / +5% Incoming Damage", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "netherite_helmet", "name": "&5&lPhantom Helm", "lore": ["&8&m------------------------", "&5&lHEROIC HELMET", "&7Set: &fPhantom", "&7Bonus: &fGuarantee one Holy White Scroll drop per kill", "&7Role: &fGlass cannon", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "night_vision", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "netherite_chestplate", "name": "&5&lPhantom Chestplate", "lore": ["&8&m------------------------", "&5&lHEROIC CHESTPLATE", "&7Set: &fPhantom", "&7Bonus: &f+55% outgoing damage", "&7Role: &fGlass cannon", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "netherite_leggings", "name": "&5&lPhantom Leggings", "lore": ["&8&m------------------------", "&5&lHEROIC LEGGINGS", "&7Set: &fPhantom", "&7Bonus: &f+25% incoming damage", "&7Role: &fGlass cannon", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "netherite_boots", "name": "&5&lPhantom Boots", "lore": ["&8&m------------------------", "&5&lHEROIC BOOTS", "&7Set: &fPhantom", "&7Bonus: &fSoul-pressure duelist", "&7Role: &fGlass cannon", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 1, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.20, "incoming_damage_percent": -0.10, "effect": "strength", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.55, "incoming_damage_percent": -0.25, "effect": "strength", "amplifier": 1, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "heroic",
+			"name": "&0&lHeroic",
+			"bonus_lore": ["&8&m------------------------", "&0&lSET BONUS", "&7Black leather armor with reinforced plating", "&7Compatible with Heroic Upgrade", "&7Unbreakable resilience beyond netherite", "&7Designed for max-compatible enchant stacking", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "leather_helmet", "name": "&0&lHeroic Helm", "lore": ["&8&m------------------------", "&0&lHEROIC HELMET", "&7Set: &fHeroic", "&7Bonus: &fBlack reinforced leather", "&7Role: &fAdmin godset", "&8&m------------------------"], "glint": true, "unbreakable": true, "custom_color": {"r": 8, "g": 8, "b": 8}, "piece_bonuses": [{"effect": "resistance", "amplifier": 0, "duration_seconds": 8}]},
+				"chestplate": {"material": "leather_chestplate", "name": "&0&lHeroic Chestplate", "lore": ["&8&m------------------------", "&0&lHEROIC CHESTPLATE", "&7Set: &fHeroic", "&7Bonus: &fStronger than netherite", "&7Role: &fAdmin godset", "&8&m------------------------"], "glint": true, "unbreakable": true, "custom_color": {"r": 8, "g": 8, "b": 8}, "piece_bonuses": [{"effect": "absorption", "amplifier": 0, "duration_seconds": 8}]},
+				"leggings": {"material": "leather_leggings", "name": "&0&lHeroic Leggings", "lore": ["&8&m------------------------", "&0&lHEROIC LEGGINGS", "&7Set: &fHeroic", "&7Bonus: &fFully compatible with max enchants", "&7Role: &fAdmin godset", "&8&m------------------------"], "glint": true, "unbreakable": true, "custom_color": {"r": 8, "g": 8, "b": 8}, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 8}]},
+				"boots": {"material": "leather_boots", "name": "&0&lHeroic Boots", "lore": ["&8&m------------------------", "&0&lHEROIC BOOTS", "&7Set: &fHeroic", "&7Bonus: &fBuilt for god-set uptime", "&7Role: &fAdmin godset", "&8&m------------------------"], "glint": true, "unbreakable": true, "custom_color": {"r": 8, "g": 8, "b": 8}, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 8}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.12, "incoming_damage_percent": 0.10, "effect": "strength", "amplifier": 0, "duration_seconds": 6},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.25, "incoming_damage_percent": 0.20, "knockback_reduction_percent": 0.25, "effect": "resistance", "amplifier": 1, "duration_seconds": 6}
+			]
+		},
+		{
+			"id": "ranger",
+			"name": "&2&lRanger",
+			"bonus_lore": ["&8&m------------------------", "&2&lSET BONUS", "&7-25% Damage from Enemy Bows", "&7+50% Increased Bow Damage with Ranger Bow", "&7Immune to Teleblock", "&7Gears IV", "&7Bow Bonus: up to 50% scaled damage over distance", "&7+33% Bidirectional Teleportation Distance", "&7-25% Incoming Damage from Enemy Bows", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "leather_helmet", "name": "&2&lRanger Helm", "lore": ["&8&m------------------------", "&2&lHEROIC HELMET", "&7Set: &fRanger", "&7Bonus: &fTeleblock immunity", "&7Role: &fBow specialist", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "night_vision", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "leather_chestplate", "name": "&2&lRanger Chestplate", "lore": ["&8&m------------------------", "&2&lHEROIC CHESTPLATE", "&7Set: &fRanger", "&7Bonus: &f-25% damage from enemy bows", "&7Role: &fBow specialist", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "leather_leggings", "name": "&2&lRanger Leggings", "lore": ["&8&m------------------------", "&2&lHEROIC LEGGINGS", "&7Set: &fRanger", "&7Bonus: &fGears IV", "&7Role: &fBow specialist", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 1, "duration_seconds": 6}]},
+				"boots": {"material": "leather_boots", "name": "&2&lRanger Boots", "lore": ["&8&m------------------------", "&2&lHEROIC BOOTS", "&7Set: &fRanger", "&7Bonus: &f+33% bidirectional teleport distance", "&7Role: &fBow specialist", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "incoming_damage_percent": 0.10, "effect": "speed", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.25, "incoming_damage_percent": 0.25, "effect": "speed", "amplifier": 1, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "supreme",
+			"name": "&b&lSupreme",
+			"bonus_lore": ["&8&m------------------------", "&b&lSET BONUS", "&7Gears IV", "&7Divine Enlighted III", "&7No Fall Damage / Food Loss", "&7+15% Outgoing Damage", "&7+10% Incoming Damage from Enemy Bows", "&720% Chance: Boosted Chainsaw or Keg (5s)", "&7Fanny Pack: +20% Outgoing Damage / -10% Incoming Damage", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "golden_helmet", "name": "&b&lSupreme Helm", "lore": ["&8&m------------------------", "&b&lHEROIC HELMET", "&7Set: &fSupreme", "&7Bonus: &fGears IV", "&7Role: &fPush enabler", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "haste", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "golden_chestplate", "name": "&b&lSupreme Chestplate", "lore": ["&8&m------------------------", "&b&lHEROIC CHESTPLATE", "&7Set: &fSupreme", "&7Bonus: &fDivine Enlighted III", "&7Role: &fPush enabler", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "absorption", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "golden_leggings", "name": "&b&lSupreme Leggings", "lore": ["&8&m------------------------", "&b&lHEROIC LEGGINGS", "&7Set: &fSupreme", "&7Bonus: &fNo fall damage / food loss", "&7Role: &fPush enabler", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "golden_boots", "name": "&b&lSupreme Boots", "lore": ["&8&m------------------------", "&b&lHEROIC BOOTS", "&7Set: &fSupreme", "&7Bonus: &f+20% enemy bow damage taken", "&7Role: &fPush enabler", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.10, "incoming_damage_percent": 0.05, "effect": "speed", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.15, "incoming_damage_percent": 0.10, "effect": "haste", "amplifier": 0, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "yeti",
+			"name": "&f&lYeti",
+			"bonus_lore": ["&8&m------------------------", "&f&lSET BONUS", "&7+10% Outgoing Damage", "&7-10% Incoming Damage", "&7Permafrost VI", "&750% Phoenix Feather Negation", "&7Immune to Freezes", "&7Maul Bonus: +7.5% Outgoing Durability Damage / +7.5% Outgoing Damage", "&7Chance to Silence enemy /fix and /fix all in a 7x7 radius", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "iron_helmet", "name": "&f&lYeti Helm", "lore": ["&8&m------------------------", "&f&lHEROIC HELMET", "&7Set: &fYeti", "&7Bonus: &fPermafrost VI", "&7Role: &fAnti-push tank", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "resistance", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "iron_chestplate", "name": "&f&lYeti Chestplate", "lore": ["&8&m------------------------", "&f&lHEROIC CHESTPLATE", "&7Set: &fYeti", "&7Bonus: &f+10% outgoing damage", "&7Role: &fAnti-push tank", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "strength", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "iron_leggings", "name": "&f&lYeti Leggings", "lore": ["&8&m------------------------", "&f&lHEROIC LEGGINGS", "&7Set: &fYeti", "&7Bonus: &f-10% incoming damage", "&7Role: &fAnti-push tank", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "iron_boots", "name": "&f&lYeti Boots", "lore": ["&8&m------------------------", "&f&lHEROIC BOOTS", "&7Set: &fYeti", "&7Bonus: &fImmune to freezes", "&7Role: &fAnti-push tank", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "outgoing_damage_percent": 0.05, "incoming_damage_percent": 0.05, "effect": "resistance", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "outgoing_damage_percent": 0.10, "incoming_damage_percent": 0.10, "effect": "resistance", "amplifier": 1, "duration_seconds": 5}
+			]
+		},
+		{
+			"id": "yijki",
+			"name": "&9&lYijki",
+			"bonus_lore": ["&8&m------------------------", "&9&lSET BONUS", "&7-35% Incoming Damage", "&7Revenge of Yijki Passive Ability", "&7World Ender: +20% Outgoing Damage", "&7World Ender: +25% Revenge of Yijki Ability", "&7Immune to Rot and Decay", "&8&m------------------------"],
+			"pieces": {
+				"helmet": {"material": "netherite_helmet", "name": "&9&lYijki Helm", "lore": ["&8&m------------------------", "&9&lHEROIC HELMET", "&7Set: &fYijki", "&7Bonus: &fRevenge of Yijki", "&7Role: &fPressure tank", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "strength", "amplifier": 0, "duration_seconds": 6}]},
+				"chestplate": {"material": "netherite_chestplate", "name": "&9&lYijki Chestplate", "lore": ["&8&m------------------------", "&9&lHEROIC CHESTPLATE", "&7Set: &fYijki", "&7Bonus: &f-35% incoming damage", "&7Role: &fPressure tank", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "resistance", "amplifier": 0, "duration_seconds": 6}]},
+				"leggings": {"material": "netherite_leggings", "name": "&9&lYijki Leggings", "lore": ["&8&m------------------------", "&9&lHEROIC LEGGINGS", "&7Set: &fYijki", "&7Bonus: &fRevenge of Yijki", "&7Role: &fPressure tank", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "speed", "amplifier": 0, "duration_seconds": 6}]},
+				"boots": {"material": "netherite_boots", "name": "&9&lYijki Boots", "lore": ["&8&m------------------------", "&9&lHEROIC BOOTS", "&7Set: &fYijki", "&7Bonus: &fRot and Decay immunity", "&7Role: &fPressure tank", "&8&m------------------------"], "glint": true, "piece_bonuses": [{"effect": "jump_boost", "amplifier": 0, "duration_seconds": 6}]}
+			},
+			"set_bonuses": [
+				{"min_pieces": 2, "incoming_damage_percent": 0.15, "effect": "resistance", "amplifier": 0, "duration_seconds": 5},
+				{"min_pieces": 4, "incoming_damage_percent": 0.35, "effect": "strength", "amplifier": 0, "duration_seconds": 5}
+			]
+		}
+	]
+}

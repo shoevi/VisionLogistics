@@ -1,0 +1,12 @@
+{
+	"interval_ticks": 200,
+	"message": "&8[&bServer&8] &7Online: &f{online}&7 | Uptime: &f{uptime}s &8| &f{tip}",
+	"tips": [
+		"&bServer &7Tip: Claim land early to control the war.",
+		"&bServer &7Tip: Keep kits organized before your next push.",
+		"&bServer &7Tip: Use /core modules to check the server core."
+	],
+	"messages": {
+		"ready": "Scheduled pulse task"
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"labels": {
+		"name": "claim",
+		"aliases": ["land", "territory"]
+	},
+	"messages": {
+		"ready": "Claim protection ready",
+		"description": "Manage faction claims and land protection",
+		"usage": "/claim help",
+		"player_only": "Only players can use land claims",
+		"not_in_faction": "You must be in a faction to manage land",
+		"rank_denied": "Your rank cannot manage claims",
+		"not_claimed": "That chunk is not claimed",
+		"claimed": "&aClaimed &f{world} &7chunk &b{chunk_x}&7,&b{chunk_z}",
+		"unclaimed": "&cUnclaimed &f{world} &7chunk &b{chunk_x}&7,&b{chunk_z}",
+		"info_usage": "Usage: /claim info <chunkX> <chunkZ> [world]",
+		"info_empty": "&7Chunk &f{world} &7(&b{chunk_x}&7,&b{chunk_z}&7) is unclaimed",
+		"info_title": "&bChunk &f{world} &7(&b{chunk_x}&7,&b{chunk_z}&7)",
+		"info_faction": "&7Faction: &f{name} &8[&b{tag}&8]",
+		"info_owner": "&7Claimed by: &f{player}",
+		"no_claims": "This faction does not own any claims",
+		"list_title": "&b&l{name} &7[{tag}] Claims",
+		"list_line": "&7• &f{world} &8(&b{chunk_x}&7, &b{chunk_z}&8)",
+		"map_title": "&b&lClaim Map &7({world}, r={radius})",
+		"map_legend": "&f■&7 you, &a█&7 your faction, &c█&7 enemy, &7·&7 unclaimed",
+		"radius_invalid": "Radius must be between 1 and 6"
+	},
+	"help_lines": [
+		"&7/claim claim",
+		"&7/claim unclaim",
+		"&7/claim info [chunkX] [chunkZ] [world]",
+		"&7/claim list [faction]",
+		"&7/claim map [radius]"
+	]
+}

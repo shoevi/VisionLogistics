@@ -1,0 +1,68 @@
+{
+	"labels": {
+		"name": "region",
+		"aliases": ["regions", "rg"]
+	},
+	"default_flags": {
+		"pvp": true,
+		"build": true,
+		"edit": true
+	},
+	"default_regions": [
+		{
+			"name": "spawn",
+			"world": "world",
+			"min": {"x": -128, "y": 0, "z": -128},
+			"max": {"x": 128, "y": 320, "z": 128},
+			"priority": 100,
+			"flags": {
+				"pvp": false,
+				"build": false,
+				"edit": false
+			}
+		}
+	],
+	"messages": {
+		"ready": "Regions module ready",
+		"description": "Manage PvP and protection regions",
+		"usage": "/region help",
+		"player_only": "Only players can set region positions",
+		"admin_only": "You do not have permission to manage regions",
+		"name_required": "Region name cannot be empty",
+		"region_exists": "That region already exists",
+		"region_missing": "That region does not exist",
+		"selection_missing": "Set both positions first with /region pos1 and /region pos2",
+		"selection_world_mismatch": "Both selected positions must be in the same world",
+		"flag_invalid": "Unknown flag. Use: pvp, build, edit",
+		"build_denied": "&cYou cannot build in this protected region",
+		"edit_denied": "&cYou cannot edit/interact in this protected region",
+		"pvp_denied": "&cPvP is disabled in this region",
+		"pos1_set": "&aSet region position #1",
+		"pos2_set": "&aSet region position #2",
+		"create_usage": "Usage: /region create <name> [priority]",
+		"flag_usage": "Usage: /region flag <name> <pvp|build|edit> <allow|deny>",
+		"delete_usage": "Usage: /region delete <name>",
+		"region_created": "&aCreated region &f{name}&a with priority &f{priority}",
+		"region_deleted": "&cDeleted region &f{name}",
+		"flag_updated": "&aUpdated &f{name}&a flag &f{flag}&a to &f{value}",
+		"list_empty": "No regions have been created",
+		"divider": "&8&m--------------------------------",
+		"help_title": "&b&lRegion Commands",
+		"list_title": "&b&lConfigured Regions",
+		"list_line": "&7• &f{name} &8(&7{world}&8) &7priority=&f{priority}",
+		"info_title": "&b&lRegion: &f{name}",
+		"info_world": "&7World: &f{world}",
+		"info_bounds": "&7Bounds: &f({min_x}, {min_y}, {min_z}) -> ({max_x}, {max_y}, {max_z})",
+		"info_priority": "&7Priority: &f{priority}",
+		"info_flags": "&7Flags: &fpvp={pvp} build={build} edit={edit}"
+	},
+	"help_lines": [
+		"&7/region pos1",
+		"&7/region pos2",
+		"&7/region create <name> [priority]",
+		"&7/region flag <name> <pvp|build|edit> <allow|deny>",
+		"&7/region delete <name>",
+		"&7/region info [name]",
+		"&7/region list"
+	]
+}

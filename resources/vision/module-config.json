@@ -1,0 +1,22 @@
+{
+	"manager": {
+		"boot_modules": ["status", "rank", "faction", "claim", "regions", "store", "community", "crate", "customitem", "customarmor", "enchant", "command", "pulse", "chat"]
+	},
+	"modules": [
+		{"id": "status", "class": "vision\\module\\status\\StatusModule", "enabled": true},
+		{"id": "rank", "class": "vision\\module\\rank\\RankModule", "dependencies": ["status", "branding"], "enabled": true},
+		{"id": "branding", "class": "vision\\module\\branding\\BrandingModule", "dependencies": ["status"], "enabled": false},
+		{"id": "faction", "class": "vision\\module\\faction\\FactionModule", "dependencies": ["status"], "enabled": true},
+		{"id": "claim", "class": "vision\\module\\claim\\ClaimModule", "dependencies": ["faction"], "enabled": true},
+		{"id": "regions", "class": "vision\\module\\regions\\RegionsModule", "dependencies": ["status"], "enabled": true},
+		{"id": "store", "class": "vision\\module\\store\\StoreModule", "dependencies": ["faction"], "enabled": true},
+		{"id": "community", "class": "vision\\module\\community\\CommunityModule", "dependencies": ["status", "rank", "faction", "store"], "enabled": true},
+		{"id": "crate", "class": "vision\\module\\crate\\CrateModule", "dependencies": ["status"], "enabled": true},
+		{"id": "command", "class": "vision\\module\\command\\CommandModule", "dependencies": ["status"], "enabled": true},
+		{"id": "pulse", "class": "vision\\module\\pulse\\PulseModule", "dependencies": ["status"], "enabled": true},
+		{"id": "chat", "class": "vision\\module\\chat\\ChatModule", "dependencies": ["rank"], "enabled": true},
+		{"id": "customitem", "class": "vision\\module\\customitem\\CustomItemModule", "dependencies": ["status"], "enabled": true},
+		{"id": "customarmor", "class": "vision\\module\\customarmor\\CustomArmorModule", "dependencies": ["customitem", "regions"], "enabled": true},
+		{"id": "enchant", "class": "vision\\module\\enchant\\EnchantModule", "dependencies": ["customitem", "customarmor", "regions"], "enabled": true}
+	]
+}

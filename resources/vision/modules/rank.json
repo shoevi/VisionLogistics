@@ -1,0 +1,41 @@
+{
+	"labels": {
+		"name": "rank",
+		"aliases": ["prank", "ranks"]
+	},
+	"display": {
+		"format": "&8[{rank}&8] {faction} &f{name}"
+	},
+	"help_lines": [
+		"&7/rank view [player]",
+		"&7/rank progress [player]",
+		"&7/rank list",
+		"&7/rank top [limit]",
+		"&7/rank setplayer <player> <newbie|member|skilled|elite|master|legend|champion|mythic>",
+		"&7/rank addpoints <player> <amount>",
+		"&7/rank autopromote <player>"
+	],
+	"messages": {
+		"ready": "Rank system ready",
+		"divider": "&8&m--------------------------------",
+		"description": "View or manage ranks",
+		"usage": "/rank help",
+		"profile_title": "&b&lRank Profile",
+		"profile_player": "&7Player: &f{player}",
+		"profile_player_rank": "&7Player Rank: &b{rank}",
+		"profile_points": "&7Points: &f{points}",
+		"profile_logins": "&7Logins: &f{logins}",
+		"profile_display": "&7Display: {display}",
+		"lists_title": "&b&lRank Lists",
+		"player_ranks": "&7Player ranks: &f{ranks}",
+		"progress_line": "&7{player}: &b{rank} &7({points} pts)",
+		"top_title": "&b&lTop Rank Points",
+		"top_line": "&7#{pos} &f{player} &8- &b{rank} &8(&f{points}&8)",
+		"player_set": "&aSet &f{player}&a player rank to &b{rank}",
+		"player_target": "&7Your player rank is now &b{rank}",
+		"points_usage": "Usage: /rank addpoints <player> <amount>",
+		"points_added": "&aAdded points to &f{player}&a. Total: &f{points} &8| &7Rank: &b{rank}",
+		"autopromote_done": "&aAuto-promoted &f{player}&a to &b{rank}",
+		"help_title": "&b&lRank Commands"
+	}
+}

@@ -1,0 +1,3 @@
+- Run `php -l` on each changed PHP file.
+- If Composer autoloading changes in the future, run `composer dump-autoload`.
+- No dedicated test suite existed in the repository snapshot, so syntax validation is the current baseline check.

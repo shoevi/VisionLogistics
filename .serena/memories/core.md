@@ -1,0 +1,7 @@
+- Project: VisionLogistics PocketMine-MP plugin.
+- Root plugin class: `vision\VisionEngine`.
+- Architecture is currently minimal; module system lives under `src/vision/module/`.
+- Module manager is dependency-aware, lazy, and unloads instances on disable for lower memory use.
+- Future plugin-specific behavior should be registered from `VisionEngine::registerModules()` rather than scattered across lifecycle hooks.
+- Related notes: `mem:tech_stack` for platform/build details, `mem:conventions` for code patterns, `mem:suggested_commands` for Windows-safe commands, and `mem:task_completion` for validation steps.
+- Module configuration is loaded from `src/vision/module/module-config.json` during plugin load; the manifest can register module classes and explicit boot targets.

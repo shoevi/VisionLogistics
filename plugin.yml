@@ -1,0 +1,50 @@
+name: VisionLogistics
+version: 1.0.0
+main: vision\VisionEngine
+description: Modular core for OP factions-style servers
+author: ServerCore
+api: 5.0.0
+website: https://github.com
+permissions:
+  vision.command.use:
+    default: true
+  vision.command.reload:
+    default: op
+  vision.faction.use:
+    default: true
+  vision.faction.admin:
+    default: op
+  vision.rank.use:
+    default: true
+  vision.rank.manage:
+    default: op
+  vision.store.use:
+    default: true
+  vision.community.use:
+    default: true
+  vision.community.admin:
+    default: op
+  vision.crate.use:
+    default: true
+  vision.crate.admin:
+    default: op
+  vision.customitem.use:
+    default: true
+  vision.customitem.admin:
+    default: op
+  vision.customarmor.use:
+    default: true
+  vision.customarmor.admin:
+    default: op
+  vision.enchant.use:
+    default: true
+  vision.enchant.admin:
+    default: op
+  vision.claim.use:
+    default: true
+  vision.claim.bypass:
+    default: op
+  vision.regions.use:
+    default: true
+  vision.regions.admin:
+    default: op

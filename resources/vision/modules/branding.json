@@ -1,0 +1,16 @@
+{
+	"messages": {
+		"ready": "&aBranding module ready",
+		"offline": "&7Branding module offline",
+		"join": "&8[&a+&8] &f{player} &7joined the server",
+		"quit": "&8[&c-&8] &f{player} &7left the server",
+		"action_bar": "&7Connected to the server core"
+	},
+	"title": {
+		"main": "&bWelcome",
+		"sub": "&7OP factions ready for the grind",
+		"fade_in": 10,
+		"stay": 40,
+		"fade_out": 10
+	}
+}

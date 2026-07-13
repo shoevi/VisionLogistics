@@ -1,0 +1,5 @@
+- Language: PHP 8.1+.
+- Runtime/framework: PocketMine-MP 5.x.
+- Autoloading: Composer PSR-4 (`vision\\` => `src/vision/`).
+- Main entrypoint declared in `plugin.yml`.
+- No repo-local test framework or scripts were present beyond Composer metadata.

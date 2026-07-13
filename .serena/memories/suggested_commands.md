@@ -1,0 +1,3 @@
+- Syntax check changed PHP files: `php -l <file>`.
+- Example Windows path form: `c:\Pocketmine Server Development\VisionLogistics\...`.
+- Composer files are present, but no project-specific scripts were defined yet.

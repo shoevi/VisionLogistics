@@ -1,0 +1,6 @@
+- Use strict types and PSR-4 namespaces under `vision\`.
+- Prefer final classes for infrastructure objects.
+- Module lifecycle is explicit: `onLoad()`, `onEnable()`, `onDisable()`.
+- Module manager keeps instances only while enabled; disabled modules are released to keep memory footprint low.
+- New module registrations should go through `VisionEngine::registerModules()`.
+- Embedded module manifests live at `src/vision/module/module-config.json`; the manager reads them on load and can boot only the manifest-selected modules.

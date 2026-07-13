@@ -1,0 +1,111 @@
+{
+	"messages": {
+		"ready": "Community features ready",
+		"join_action_bar": ""
+	},
+	"board_refresh_ticks": 200,
+	"boards": [
+		{
+			"id": "top-factions",
+			"type": "top_factions",
+			"title": "&bTop Factions",
+			"limit": 3,
+			"offset": {"x": 4.5, "y": 2.8, "z": -2.5}
+		},
+		{
+			"id": "top-ranks",
+			"type": "top_ranks",
+			"title": "&dTop Grinders",
+			"limit": 3,
+			"offset": {"x": -4.5, "y": 2.8, "z": -2.5}
+		},
+		{
+			"id": "event-board",
+			"type": "info",
+            "title": "&e♛ About VisionHQ ♛",
+			"lines": [
+				"&7VisionHQ is a community-driven server.",
+                "&7It's a place where you can:",
+                "&7- Join a faction and grind for glory.",
+                "&7- Participate in events and challenges.",
+                "&7- Trade and interact with other players.",
+                "&7- Enjoy a balanced and fun gameplay experience.",
+                "&7&lJoin our Discord &7to stay updated!",
+                "&7https://discord.gg/424242424242424242",
+                "&7&lFollow us on Twitter &7for news and updates!",
+                "&7https://twitter.com/VisionHQ"
+
+			],
+			"offset": {"x": 0.0, "y": 3.0, "z": 6.0}
+		}
+	],
+	"npcs": [
+		{
+			"id": "guide",
+			"name": "&bCommunity Guide",
+			"subtitle": "&7Tap for the event rundown",
+			"title": "&bSpawn Guide",
+			"subtitle_message": "&7Boards, store access and FX are all live.",
+			"message": "&bGuide &8> &7Watch the holograms, grind credits with your faction, and stay near spawn for the timed light and sound bursts.",
+			"sound": "bell",
+			"variant": 1,
+			"offset": {"x": -2.0, "y": 1.0, "z": 1.5},
+			"yaw": 40
+		},
+		{
+			"id": "quartermaster",
+			"name": "&6Quartermaster",
+			"subtitle": "&7Tap to open the supply store",
+			"title": "&6Supply Route",
+			"subtitle_message": "&7Faction vault purchases only.",
+			"message": "&6Quartermaster &8> &7Your faction vault pays for raid kits, defenses and supplies.",
+			"sound": "xp",
+			"action": "store",
+			"variant": 3,
+			"offset": {"x": 2.0, "y": 1.0, "z": 1.5},
+			"yaw": -40
+		}
+	],
+	"ambient_effects": {
+		"enabled": true,
+		"interval_ticks": 1200,
+		"cycle": [
+			{
+				"id": "sunrise-surge",
+				"time": 1000,
+				"hold_ticks": 120,
+				"sound": "bell",
+				"particle": "enchant",
+				"bursts": 3,
+				"message": "&6Sunrise surge lighting up spawn."
+			},
+			{
+				"id": "storm-burst",
+				"time": 18000,
+				"hold_ticks": 140,
+				"sound": "explode",
+				"particle": "storm",
+				"bursts": 4,
+				"message": "&5Storm burst rolling through spawn."
+			},
+			{
+				"id": "ember-show",
+				"time": 13000,
+				"hold_ticks": 120,
+				"sound": "firework",
+				"particle": "flame",
+				"bursts": 5,
+				"message": "&cEmber show active near spawn."
+			},
+			{
+				"id": "rift-pulse",
+				"time": 6000,
+				"hold_ticks": 100,
+				"sound": "pop",
+				"particle": "portal",
+				"bursts": 3,
+				"message": "&dRift pulse changing the vibe at spawn."
+			}
+		]
+	}
+}

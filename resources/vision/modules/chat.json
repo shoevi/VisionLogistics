@@ -1,0 +1,6 @@
+{
+	"format": "{display} &8» &7{message}",
+	"messages": {
+		"ready": "Chat module ready"
+	}
+}

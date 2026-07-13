@@ -1,0 +1,19 @@
+{
+	"labels": {
+		"name": "core",
+		"aliases": ["server", "modules"]
+	},
+	"messages": {
+		"registered": "Registered /core command",
+		"description": "Shows module status and server information",
+		"usage": "/core [status|modules|reload]",
+		"reload_denied": "&cYou do not have permission to reload the module stack.",
+		"reloaded": "&aModule stack reloaded.",
+		"divider": "&8&m-----------------------------",
+		"title": "&b&lServer &7Module Core",
+		"summary": "&7Loaded modules: &f{loaded} &7Active modules: &f{active}",
+		"hint": "&7Use &f/core modules &7for the module list.",
+		"modules_title": "&b&lRegistered Modules",
+		"module_line": "{state}• &f{id}"
+	}
+}

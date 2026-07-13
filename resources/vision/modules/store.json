@@ -1,0 +1,30 @@
+{
+	"labels": {
+		"name": "store",
+		"aliases": ["fstore", "supplystore"]
+	},
+	"menu_name": "&bSupply &8| &7Store",
+	"decor": {
+		"title": "&bSupply Store",
+		"info": "&7Faction credits are stored on your faction account."
+	},
+	"offer_lore": {
+		"cost": "&7Cost: &f{price}",
+		"hint": "&7Click to buy from the faction vault"
+	},
+	"messages": {
+		"ready": "Supply store ready",
+		"description": "Open the supply store",
+		"usage": "/store",
+		"player_only": "&cOnly players can use the store.",
+		"faction_required": "&cYou must be in a faction to use the store.",
+		"insufficient": "&cYour faction does not have enough credits.",
+		"inventory_full": "&eYour inventory was full, some items were left on the ground.",
+		"purchased": "&aPurchased &f{name}&a for &f{price}&a faction credits."
+	},
+	"offers": [
+		{"slot": 11, "name": "Raid Kit", "price": 250, "rewards": [{"item": "diamond_sword"}, {"item": "golden_apple", "count": 16}, {"item": "obsidian", "count": 32}]},
+		{"slot": 13, "name": "Base Supplies", "price": 180, "rewards": [{"item": "ender_pearl", "count": 16}, {"item": "cooked_beef", "count": 32}, {"item": "obsidian", "count": 16}]},
+		{"slot": 15, "name": "Defense Pack", "price": 220, "rewards": [{"item": "diamond_chestplate"}, {"item": "arrow", "count": 64}, {"item": "obsidian", "count": 24}]}
+	]
+}

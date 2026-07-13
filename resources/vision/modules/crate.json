@@ -1,0 +1,92 @@
+{
+	"labels": {
+		"name": "crate",
+		"aliases": ["crates", "lootbox", "lootboxes", "spacechest", "spacechests", "monthlycrate", "monthlycrates", "cosmiccrate"]
+	},
+	"messages": {
+		"ready": "Crate module ready",
+		"description": "Browse lootboxes, space chests, and monthly crates",
+		"usage": "/crate <list|show|open|item|give|edit|help> [section] [id]",
+		"divider": "&8&m-----------------------------",
+		"help_title": "&b&lCrate Commands",
+		"list_title": "&b&l{section}",
+		"list_line": "&7• &f{id}",
+		"list_empty": "&7No entries are configured for that section.",
+		"player_only": "&cOnly players can open crate inventories.",
+		"show_usage": "&cUsage: /crate show <id> OR /crate show <section> <id>",
+		"item_usage": "&cUsage: /crate item <id> [amount] OR /crate item <section> <id> [amount]",
+		"give_usage": "&cUsage: /crate give <player> <id> [amount] OR /crate give <player> <section> <id> [amount]",
+		"edit_usage": "&cUsage: /crate edit <id> OR /crate edit <section> <id>",
+		"admin_only": "&cYou do not have permission to manage crate items.",
+		"target_offline": "&cThat player must be online.",
+		"amount_positive": "&cAmount must be at least 1.",
+		"item_given_self": "&aReceived {amount}x crate item &f{id}&a. Left-click it to open.",
+		"item_given_sender": "&aGave {amount}x crate item &f{id}&a to &f{player}&a.",
+		"item_given_target": "&bYou received {amount}x crate item &f{id}&b from &f{player}&b. Left-click to open.",
+		"unknown_entry": "&cUnknown crate entry id: {id}",
+		"section_summary": "&7{section}: &f{ids}"
+	},
+	"help_lines": [
+		"&7/crate list [monthly|space|lootbox]",
+		"&7/crate show <id>",
+		"&7/crate show <section> <id>",
+		"&7/crate open <id>",
+		"&7/crate item <id> [amount]",
+		"&7/crate give <player> <id> [amount]",
+		"&7/crate edit <id>"
+	],
+	"lootboxes": [
+		{
+			"id": "admin_feast_lootbox",
+			"display": "&c&lAdmin Feast Lootbox",
+			"description": "High-end admin-tier lootbox reward line."
+		},
+		{
+			"id": "ancient_equipment_lootbox",
+			"display": "&6&lAncient Equipment Lootbox",
+			"description": "Contains Ancient-themed elite equipment rewards."
+		}
+	],
+	"space_chests": [
+		{
+			"id": "memory_chest",
+			"display": "&b&lMemory Chest",
+			"description": "Special chest reward commonly found in themed crates."
+		}
+	],
+	"monthly_crates": [
+		{
+			"id": "cosmic_january_2021",
+			"display": "&b&l『 Cosmic Crate 』 &fJanuary 2021",
+			"description": "Cosmic Crates are monthly themed holiday crates that only offer the best of the best.",
+			"guaranteed_total_items": 10,
+			"unlock": {
+				"latest": "https://shop.cosmicpe.me/",
+				"legacy": "Previous years are available in-game."
+			},
+			"admin_items": [
+				"Snow Golem Disguise"
+			],
+			"cosmetic_items": [
+				"Upside-down Heroic Disguise"
+			],
+			"treasure_items": [
+				"2021 Enchantment Table",
+				"2-5x Memory Chests",
+				"1-2x Leviathan Totem OR Consecration Altar",
+				"1-2x Holiday 2018 OR 2019 Cosmic Crate",
+				"1-2x 2021 Pet Box",
+				"1-2x Roast Turkey OR Pumpkin Pie",
+				"5-15x Snowman Spawners"
+			],
+			"bonus_items": [
+				"Thanksgiving 2020 Cosmic Crate",
+				"Interstellar Rank Orb",
+				"Admin Feast Lootbox",
+				"Hack Terminal",
+				"Forbidden Books",
+				"2x Ancient Equipment Lootboxes"
+			]
+		}
+	]
+}

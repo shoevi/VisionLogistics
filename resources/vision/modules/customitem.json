@@ -1,0 +1,298 @@
+{
+	"labels": {
+		"name": "citem",
+		"aliases": ["customitem", "vitem"]
+	},
+	"messages": {
+		"ready": "Custom item module ready",
+		"description": "Manage custom items",
+		"usage": "/citem help",
+		"divider": "&8&m-----------------------------",
+		"help_title": "&d&lCustom Item Commands",
+		"help_ids": "&7Item IDs: &f{ids}",
+		"list_title": "&d&lCustom Items",
+		"list_line": "&7• &f{id}",
+		"list_empty": "No custom items are configured",
+		"admin_only": "You do not have permission to give custom items",
+		"give_usage": "Usage: /citem give <player> <id> [amount]",
+		"all_usage": "Usage: /citem all <id> [amount]",
+		"giveall_usage": "Usage: /citem giveall <player> [amount]",
+		"target_offline": "That player must be online",
+		"no_online_players": "No players are currently online",
+		"given_sender": "&aGave {amount}x {id} to {player}.",
+		"given_target": "&dYou received {amount}x {id} from {player}.",
+		"given_all": "&aGave {amount}x {id} to {count} online players.",
+		"given_all_items_sender": "&aGave all custom items to {player} (&f{items}&a types, {amount}x each).",
+		"given_all_items_target": "&dYou received all custom items from {player} (&f{items}&d types, {amount}x each).",
+		"unknown_item": "Unknown custom item id",
+		"amount_positive": "Amount must be at least 1",
+		"cooldown": "&c{item} is on cooldown for {seconds}s.",
+		"activated": "&dActivated {item}&d."
+	},
+	"help_lines": [
+		"&7/citem list",
+		"&7/citem give <player> <id> [amount]",
+		"&7/citem all <id> [amount]",
+		"&7/citem giveall <player> [amount]"
+	],
+	"items": [
+		{
+			"id": "heroic_upgrade",
+			"material": "yellow_dye",
+			"name": "&e&lHeroic Upgrade",
+			"lore": [
+				"&8&m------------------------",
+				"&e&lHEROIC TIER",
+				"&7Use: &fDrag onto diamond armor",
+				"&7Result: &fTransforms it into black heroic leather armor",
+				"&7Upgrade: &fCompatible enchants are preserved when possible",
+				"&8&m------------------------"
+			],
+			"glint": true
+		},
+		{
+			"id": "phase_shard",
+			"material": "chorus_fruit",
+			"name": "&d&lPhase Shard",
+			"lore": [
+				"&8&m------------------------",
+				"&d&lMYTHIC MOBILITY",
+				"&7Trigger: &fRight Click",
+				"&7Effect: &fBlink dash",
+				"&7Use: &fGap-close, kite, or escape",
+				"&7Cooldown: &f9s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "use",
+				"type": "shadow_dash",
+				"cooldown_seconds": 9,
+				"settings": {
+					"horizontal": 1.85,
+					"vertical": 0.45
+				}
+			}
+		},
+		{
+			"id": "vortex_beacon",
+			"material": "ender_eye",
+			"name": "&5&lVortex Beacon",
+			"lore": [
+				"&8&m------------------------",
+				"&5&lMYTHIC CONTROL",
+				"&7Trigger: &fRight Click",
+				"&7Effect: &fGravity pull",
+				"&7Use: &fDrag enemies into your team",
+				"&7Cooldown: &f22s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "use",
+				"type": "gravity_well",
+				"cooldown_seconds": 22,
+				"settings": {
+					"radius": 5.8,
+					"pull_strength": 0.82,
+					"vertical": 0.24,
+					"self_speed_level": 0,
+					"self_speed_duration": 3.5
+				}
+			}
+		},
+		{
+			"id": "raider_horn",
+			"material": "nether_star",
+			"name": "&c&lRaider Horn",
+			"lore": [
+				"&8&m------------------------",
+				"&c&lLEGENDARY OFFENSE",
+				"&7Trigger: &fRight Click",
+				"&7Effect: &fWarcry steroids",
+				"&7Use: &fBurst push before pearl-in",
+				"&7Cooldown: &f24s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "use",
+				"type": "battlecry",
+				"cooldown_seconds": 24,
+				"settings": {
+					"duration_seconds": 7,
+					"resistance_level": 0,
+					"strength_level": 1,
+					"heal": 2,
+					"radius": 5,
+					"cleanse": true
+				}
+			}
+		},
+		{
+			"id": "guardian_idol",
+			"material": "totem_of_undying",
+			"name": "&6&lGuardian Idol",
+			"lore": [
+				"&8&m------------------------",
+				"&6&lLEGENDARY DEFENSE",
+				"&7Trigger: &fRight Click",
+				"&7Effect: &fDefensive surge",
+				"&7Use: &fStabilize while getting focused",
+				"&7Cooldown: &f26s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "use",
+				"type": "fortify_burst",
+				"cooldown_seconds": 26,
+				"settings": {
+					"duration_seconds": 8,
+					"resistance_level": 1,
+					"strength_level": 0,
+					"heal": 4,
+					"radius": 5.5,
+					"absorption_level": 1
+				}
+			}
+		},
+		{
+			"id": "purge_totem",
+			"material": "echo_shard",
+			"name": "&b&lPurge Totem",
+			"lore": [
+				"&8&m------------------------",
+				"&b&lSUPPORT CLEANSE",
+				"&7Trigger: &fRight Click",
+				"&7Effect: &fCleanses allies and stabilizes the frontline",
+				"&7Use: &fStrip poison, slowness, and weakness from your push",
+				"&7Cooldown: &f20s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "use",
+				"type": "fortify_burst",
+				"cooldown_seconds": 20,
+				"settings": {
+					"duration_seconds": 6,
+					"resistance_level": 0,
+					"strength_level": 0,
+					"heal": 2,
+					"radius": 6,
+					"cleanse": true,
+					"absorption_level": 0
+				}
+			}
+		},
+		{
+			"id": "storm_chain",
+			"material": "lightning_rod",
+			"name": "&e&lStorm Chain",
+			"lore": [
+				"&8&m------------------------",
+				"&e&lOFFENSIVE STRIKE",
+				"&7Trigger: &fHit",
+				"&7Effect: &fChains damage into nearby enemies",
+				"&7Use: &fPunish stacked teams and anchor fights",
+				"&7Cooldown: &f10s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "hit",
+				"type": "chain_strike",
+				"cooldown_seconds": 10,
+				"proc_chance": 0.6,
+				"settings": {
+					"bonus_damage": 2,
+					"chain_radius": 4.2,
+					"chain_damage_scale": 0.32,
+					"max_targets": 5,
+					"slowness_level": 10,
+					"slowness_duration_seconds": 2.5
+				}
+			}
+		},
+		{
+			"id": "sanctum_banner",
+			"material": "banner",
+			"name": "&a&lSanctum Banner",
+			"lore": [
+				"&8&m------------------------",
+				"&a&lSUPPORT AURA",
+				"&7Trigger: &fRight Click",
+				"&7Effect: &fBolsters allies in a short radius",
+				"&7Use: &fTurn a push into a fortified advance",
+				"&7Cooldown: &f28s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "use",
+				"type": "battlecry",
+				"cooldown_seconds": 28,
+				"settings": {
+					"duration_seconds": 9,
+					"resistance_level": 1,
+					"strength_level": 0,
+					"heal": 2,
+					"radius": 6.5,
+					"cleanse": true
+				}
+			}
+		},
+		{
+			"id": "siege_feather",
+			"material": "feather",
+			"name": "&b&lSiege Feather",
+			"lore": [
+				"&8&m------------------------",
+				"&b&lEPIC ROTATION",
+				"&7Trigger: &fRight Click",
+				"&7Effect: &fLong dash burst",
+				"&7Use: &fCross walls and reposition fast",
+				"&7Cooldown: &f14s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "use",
+				"type": "shadow_dash",
+				"cooldown_seconds": 14,
+				"settings": {
+					"horizontal": 2.05,
+					"vertical": 0.5
+				}
+			}
+		},
+		{
+			"id": "collapse_core",
+			"material": "amethyst_shard",
+			"name": "&9&lCollapse Core",
+			"lore": [
+				"&8&m------------------------",
+				"&9&lMYTHIC DISRUPTION",
+				"&7Trigger: &fRight Click",
+				"&7Effect: &fMini gravity trap",
+				"&7Use: &fBreak enemy spacing and peel",
+				"&7Cooldown: &f18s",
+				"&8&m------------------------"
+			],
+			"glint": true,
+			"ability": {
+				"trigger": "use",
+				"type": "gravity_well",
+				"cooldown_seconds": 18,
+				"settings": {
+					"radius": 4.6,
+					"pull_strength": 0.9,
+					"vertical": 0.3,
+					"self_speed_level": 1,
+					"self_speed_duration": 2.5
+				}
+			}
+		}
+	]
+}
